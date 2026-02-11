@@ -24,7 +24,7 @@ The main goal of the project is to understand how real-world music streaming pla
 
 ## 🌐 Live Project Link
 
-
+👉 https://varungurnani1.github.io/DA-MUSIC/
 
 ---
 
